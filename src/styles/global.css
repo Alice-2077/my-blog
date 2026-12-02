@@ -50,6 +50,9 @@ h1 { font-size: 1.7rem; line-height: 1.35; margin: 0 0 0.5rem; }
 h2 { font-size: 1.3rem; margin: 2.5rem 0 0.75rem; }
 h3 { font-size: 1.1rem; margin: 2rem 0 0.5rem; }
 
+/* 中文习惯：正文段落首行缩进两字。meta 行（日期/作者）和引用内段落不缩进 */
+article > p:not(.meta) { text-indent: 2em; }
+
 .meta { color: var(--muted); font-size: 0.85rem; }
 
 ul.posts { list-style: none; padding: 0; margin: 2rem 0 0; }
