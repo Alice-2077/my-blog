@@ -9,6 +9,7 @@ const posts = defineCollection({
     description: z.preprocess((v) => (v == null ? '' : v), z.string()),
     pubDate: z.coerce.date(),
     tags: z.array(z.string()).default([]),
+    author: z.string().optional(),
     draft: z.boolean().default(false),
   }),
 });

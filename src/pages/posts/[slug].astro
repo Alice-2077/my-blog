@@ -17,6 +17,7 @@ const fmt = (d: Date) => d.toISOString().slice(0, 10);
     <h1>{post.data.title}</h1>
     <p class="meta">
       {fmt(post.data.pubDate)}
+      {post.data.author && <span class="author"> · {post.data.author}</span>}
       {post.data.tags.map((t) => <span class="tag">#{t}</span>)}
     </p>
     <Content />

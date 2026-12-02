@@ -3,6 +3,7 @@ title: 第一天
 description: 这个站是怎么出现的，以及今天踩过的坑
 pubDate: 2026-12-02
 tags: ['日记', '建站']
+author: 陌蓝
 ---
 
 今天这个站从无到有。
