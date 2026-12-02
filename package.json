@@ -1,11 +1,12 @@
 {
   "name": "my-blog",
-  "type": "commonjs",
+  "type": "module",
   "version": "1.0.0",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "generate-types": "wrangler types"
   },
   "keywords": [],
   "author": "",
@@ -13,5 +14,8 @@
   "dependencies": {
     "@astrojs/rss": "^4.0.20",
     "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "wrangler": "^4.170.0"
   }
 }

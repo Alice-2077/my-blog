@@ -1,7 +1,9 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 
-// 上线时把 site 改成你的正式域名，RSS 和 sitemap 的绝对地址靠它
+// 纯静态输出：产物是可直传的静态文件，不需要 Cloudflare adapter
+// 上线后把 site 改成正式域名，RSS 的绝对链接靠它
 export default defineConfig({
   site: 'https://example.com',
+  output: 'static',
 });

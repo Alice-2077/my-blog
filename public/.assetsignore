@@ -1,0 +1,5 @@
+# 打包静态资源时排除的文件
+node_modules
+dist
+.git
+.wrangler
