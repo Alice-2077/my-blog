@@ -76,6 +76,8 @@ pre {
   border-radius: 8px;
   padding: 1rem;
   overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
   font-size: 0.85rem;
   line-height: 1.6;
 }
