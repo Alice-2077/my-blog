@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import { AUTHOR } from '../consts';
+---
+
+<Base title="关于" description="关于这个站">
+  <h1>关于</h1>
+  <p>我是{AUTHOR}，这里放一些零散的记录。</p>
+  <p>站是用 Astro 静态生成的，文章都是 <code>src/content/posts/</code> 下的 Markdown 文件。</p>
+</Base>
